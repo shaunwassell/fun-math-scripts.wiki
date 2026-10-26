@@ -3,4 +3,4 @@
 Welcome to the fun-math-scripts wiki!
 
 ### Frequently visited:
-1. [[Coding Standards]]
+1. [Learn more about our coding standards](Coding Standards)
